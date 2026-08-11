@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Schéma de modèle conceptuel de données avec trois entités reliées et un tableau de bord">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1e23"/><stop offset="1" stop-color="#111114"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#565b64"/><stop offset="1" stop-color="#e4e8ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <!-- liens entre entités -->
+  <g stroke="#c8ccd4" stroke-width="1.6" fill="none" opacity=".45">
+    <path d="M262 168 h86 v92 h64"/>
+    <path d="M262 400 h86 v-92 h64"/>
+    <path d="M556 284 h58"/>
+  </g>
+  <g fill="#c8ccd4" opacity=".6">
+    <circle cx="352" cy="284" r="3.4"/><circle cx="352" cy="168" r="3.4"/><circle cx="352" cy="400" r="3.4"/>
+  </g>
+
+  <!-- entité CLIENT -->
+  <g>
+    <rect x="70" y="120" width="192" height="96" rx="9" fill="#22222a" stroke="#c8ccd4" stroke-opacity=".38"/>
+    <rect x="70" y="120" width="192" height="27" rx="9" fill="#3c3c46"/>
+    <text x="86" y="139" font-family="Georgia,serif" font-size="14" fill="#f0f1f3" letter-spacing="1.6">CLIENT</text>
+    <g stroke="#c8ccd4" stroke-opacity=".24" stroke-width="1.4">
+      <path d="M86 166 h118"/><path d="M86 186 h150"/><path d="M86 204 h96"/>
+    </g>
+  </g>
+
+  <!-- entité ARTISAN -->
+  <g>
+    <rect x="70" y="352" width="192" height="96" rx="9" fill="#22222a" stroke="#c8ccd4" stroke-opacity=".38"/>
+    <rect x="70" y="352" width="192" height="27" rx="9" fill="#3c3c46"/>
+    <text x="86" y="371" font-family="Georgia,serif" font-size="14" fill="#f0f1f3" letter-spacing="1.6">ARTISAN</text>
+    <g stroke="#c8ccd4" stroke-opacity=".24" stroke-width="1.4">
+      <path d="M86 398 h140"/><path d="M86 418 h104"/><path d="M86 436 h126"/>
+    </g>
+  </g>
+
+  <!-- entité pivot PRESTATION -->
+  <g>
+    <rect x="416" y="228" width="140" height="112" rx="9" fill="#2b2b33" stroke="#e4e8ee" stroke-opacity=".55"/>
+    <rect x="416" y="228" width="140" height="27" rx="9" fill="#4a4a55"/>
+    <text x="432" y="247" font-family="Georgia,serif" font-size="13" fill="#f6f7f9" letter-spacing="1.4">PRESTATION</text>
+    <g stroke="#e4e8ee" stroke-opacity=".28" stroke-width="1.4">
+      <path d="M432 274 h92"/><path d="M432 294 h68"/><path d="M432 313 h104"/>
+    </g>
+  </g>
+
+  <!-- tableau de bord -->
+  <g>
+    <rect x="614" y="196" width="126" height="176" rx="9" fill="#22222a" stroke="#c8ccd4" stroke-opacity=".38"/>
+    <text x="630" y="221" font-family="Georgia,serif" font-size="11" fill="#8d929c" letter-spacing="2">KPI</text>
+    <g>
+      <rect x="632" y="300" width="16" height="50" rx="3" fill="url(#bar)" opacity=".8"/>
+      <rect x="656" y="278" width="16" height="72" rx="3" fill="url(#bar)" opacity=".8"/>
+      <rect x="680" y="292" width="16" height="58" rx="3" fill="url(#bar)" opacity=".8"/>
+      <rect x="704" y="252" width="16" height="98" rx="3" fill="url(#bar)" opacity=".8"/>
+    </g>
+    <path d="M632 268 L656 246 L680 256 L704 232" stroke="#e4e8ee" stroke-width="1.8" fill="none" opacity=".7"/>
+    <path d="M626 358 h108" stroke="#c8ccd4" stroke-opacity=".28" stroke-width="1.4"/>
+  </g>
+
+  <text x="70" y="516" font-family="Georgia,serif" font-size="13" fill="#8d929c" letter-spacing="3">MCD · MLD · MySQL · VBA</text>
+</svg>

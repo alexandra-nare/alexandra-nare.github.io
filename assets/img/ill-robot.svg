@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Bras manipulateur à six axes et détail d'un arbre de vérin assemblé avec palette rapportée">
+  <defs>
+    <linearGradient id="rbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1e23"/><stop offset="1" stop-color="#111114"/>
+    </linearGradient>
+    <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4e8ee" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#565b64" stop-opacity=".3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#rbg)"/>
+
+  <!-- enveloppe de travail -->
+  <path d="M120 380 A 230 230 0 0 1 520 236" stroke="#c8ccd4" stroke-opacity=".16" stroke-width="1.6" stroke-dasharray="7 9" fill="none"/>
+
+  <!-- socle -->
+  <path d="M64 420 h250" stroke="#c8ccd4" stroke-opacity=".4" stroke-width="2"/>
+  <g stroke="#c8ccd4" stroke-opacity=".2" stroke-width="1.2">
+    <path d="M74 420 l-11 13 M104 420 l-11 13 M134 420 l-11 13 M164 420 l-11 13 M194 420 l-11 13 M224 420 l-11 13"/>
+  </g>
+  <rect x="112" y="384" width="76" height="36" rx="5" fill="#2a2a31" stroke="#c8ccd4" stroke-opacity=".5"/>
+
+  <!-- segments du bras : 6 axes -->
+  <g stroke="#dfe3e9" stroke-width="9" stroke-linecap="round" fill="none" opacity=".9">
+    <path d="M150 384 L242 252"/>
+    <path d="M242 252 L392 226"/>
+    <path d="M392 226 L466 268"/>
+  </g>
+  <g stroke="#6e737c" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M150 384 L242 252"/><path d="M242 252 L392 226"/><path d="M392 226 L466 268"/>
+  </g>
+  <g>
+    <circle cx="150" cy="384" r="14" fill="#26262c" stroke="#f0f1f3" stroke-width="2.2"/>
+    <circle cx="242" cy="252" r="12" fill="#26262c" stroke="#f0f1f3" stroke-width="2.2"/>
+    <circle cx="392" cy="226" r="12" fill="#26262c" stroke="#f0f1f3" stroke-width="2.2"/>
+    <circle cx="466" cy="268" r="10" fill="#26262c" stroke="#f0f1f3" stroke-width="2.2"/>
+  </g>
+  <g font-family="Georgia,serif" font-size="12" fill="#c8ccd4">
+    <text x="170" y="360">A1</text><text x="256" y="230">A2</text><text x="404" y="206">A3</text><text x="482" y="256">A4</text>
+  </g>
+  <!-- charge en bout de bras -->
+  <g stroke="#dfe3e9" stroke-width="2" opacity=".85">
+    <path d="M466 282 v42"/>
+  </g>
+  <path d="M466 330 l-5.5 -11 h11z" fill="#dfe3e9" opacity=".9"/>
+  <text x="478" y="322" font-family="Georgia,serif" font-size="12" fill="#c8ccd4">100 kg</text>
+
+  <!-- détail : arbre assemblé + palette rapportée -->
+  <g>
+    <rect x="512" y="366" width="230" height="150" rx="9" fill="#191920" stroke="#c8ccd4" stroke-opacity=".3"/>
+    <text x="528" y="392" font-family="Georgia,serif" font-size="10" fill="#8d929c" letter-spacing="2.2">ARBRE ASSEMBLÉ</text>
+
+    <!-- corps de l'arbre -->
+    <rect x="530" y="436" width="194" height="46" rx="23" fill="url(#shaft)" stroke="#c8ccd4" stroke-opacity=".5"/>
+    <!-- palette rapportée -->
+    <rect x="600" y="404" width="54" height="34" rx="4" fill="#33333b" stroke="#f0f1f3" stroke-opacity=".7"/>
+    <!-- vis et goupilles -->
+    <g fill="#dfe3e9">
+      <circle cx="612" cy="440" r="3"/><circle cx="627" cy="440" r="3"/><circle cx="642" cy="440" r="3"/>
+    </g>
+    <g stroke="#8d929c" stroke-width="1.2">
+      <path d="M612 404 v34 M627 404 v34 M642 404 v34"/>
+    </g>
+    <text x="530" y="504" font-family="Georgia,serif" font-size="10" fill="#5f636c" letter-spacing="1.6">PALETTE RAPPORTÉE · VIS &amp; GOUPILLES · TA6V</text>
+  </g>
+
+  <text x="64" y="556" font-family="Georgia,serif" font-size="13" fill="#8d929c" letter-spacing="3">CATIA V5 · AMESIM · ÉLÉMENTS FINIS</text>
+</svg>

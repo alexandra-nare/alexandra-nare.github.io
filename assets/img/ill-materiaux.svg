@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Diagramme d'Ashby module d'Young en fonction de la masse volumique, avec droite d'iso-performance et familles de matériaux retenues">
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1e23"/><stop offset="1" stop-color="#111114"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#mbg)"/>
+
+  <!-- grille log -->
+  <g stroke="#c8ccd4" stroke-opacity=".08" stroke-width="1">
+    <path d="M190 96 v352 M270 96 v352 M350 96 v352 M430 96 v352 M510 96 v352 M590 96 v352"/>
+    <path d="M110 160 h560 M110 232 h560 M110 304 h560 M110 376 h560"/>
+  </g>
+
+  <!-- axes -->
+  <g stroke="#c8ccd4" stroke-opacity=".5" stroke-width="1.8" fill="none">
+    <path d="M110 448 h560"/><path d="M110 448 v-352"/>
+  </g>
+  <g font-family="Georgia,serif" font-size="12" fill="#8d929c" letter-spacing="2.2">
+    <text x="110" y="482">MASSE VOLUMIQUE  ρ  (kg/m³)</text>
+    <text transform="translate(90 450) rotate(-90)">MODULE D'YOUNG  E  (GPa)</text>
+  </g>
+
+  <!-- droite d'iso-performance, pente 3 en log-log -->
+  <path d="M148 430 L636 132" stroke="#e4e8ee" stroke-width="2" stroke-dasharray="8 8" opacity=".85"/>
+  <text x="530" y="126" font-family="Georgia,serif" font-size="13" fill="#e4e8ee">E¹ᐟ³ / ρ</text>
+
+  <!-- matériaux éliminés -->
+  <g fill="#c8ccd4" fill-opacity=".07" stroke="#c8ccd4" stroke-opacity=".14">
+    <ellipse cx="196" cy="396" rx="52" ry="34"/>
+    <ellipse cx="252" cy="352" rx="44" ry="40"/>
+    <ellipse cx="316" cy="374" rx="38" ry="30"/>
+    <ellipse cx="238" cy="300" rx="34" ry="26"/>
+    <ellipse cx="470" cy="352" rx="46" ry="28"/>
+  </g>
+  <text x="176" y="424" font-family="Georgia,serif" font-size="11" fill="#5f636c">éliminés par filtrage</text>
+
+  <!-- candidats retenus, au-dessus de la droite -->
+  <g>
+    <ellipse cx="404" cy="212" rx="58" ry="42" fill="#e4e8ee" fill-opacity=".14" stroke="#f0f1f3" stroke-opacity=".7"/>
+    <text x="352" y="216" font-family="Georgia,serif" font-size="13" fill="#f0f1f3">CFRP</text>
+
+    <ellipse cx="486" cy="256" rx="48" ry="32" fill="#c8ccd4" fill-opacity=".1" stroke="#c8ccd4" stroke-opacity=".55"/>
+    <text x="438" y="260" font-family="Georgia,serif" font-size="12" fill="#dfe3e9">PA 66 GF30</text>
+
+    <ellipse cx="562" cy="180" rx="46" ry="34" fill="#c8ccd4" fill-opacity=".08" stroke="#c8ccd4" stroke-opacity=".42"/>
+    <text x="512" y="184" font-family="Georgia,serif" font-size="12" fill="#c8ccd4">Céramiques</text>
+
+    <ellipse cx="336" cy="288" rx="40" ry="28" fill="#c8ccd4" fill-opacity=".08" stroke="#c8ccd4" stroke-opacity=".42"/>
+    <text x="296" y="292" font-family="Georgia,serif" font-size="11" fill="#c8ccd4">Alliages Mg</text>
+  </g>
+
+  <g fill="#f0f1f3">
+    <circle cx="416" cy="200" r="4"/><circle cx="494" cy="248" r="4"/>
+    <circle cx="556" cy="172" r="4"/><circle cx="344" cy="280" r="4"/>
+  </g>
+
+  <text x="110" y="536" font-family="Georgia,serif" font-size="13" fill="#8d929c" letter-spacing="3">MÉTHODE D'ASHBY · CES EDUPACK · ECO-AUDIT</text>
+</svg>

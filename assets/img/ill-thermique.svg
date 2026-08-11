@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Ailette de refroidissement en cuivre chauffée à une extrémité, cinq capteurs et profil de température décroissant">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1e23"/><stop offset="1" stop-color="#111114"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e4e8ee"/><stop offset="1" stop-color="#565b64"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#tbg)"/>
+
+  <!-- résistance chauffante -->
+  <rect x="72" y="196" width="46" height="80" rx="5" fill="#3a3a42" stroke="#c8ccd4" stroke-opacity=".55"/>
+  <g stroke="#c8ccd4" stroke-opacity=".55" stroke-width="1.6" fill="none">
+    <path d="M82 210 h26 M82 226 h26 M82 242 h26 M82 258 h26"/>
+  </g>
+  <text x="72" y="186" font-family="Georgia,serif" font-size="11" fill="#8d929c" letter-spacing="1.8">33,6 W</text>
+
+  <!-- ailette cylindrique : barre de cuivre, L = 0,5 m -->
+  <rect x="118" y="206" width="548" height="60" rx="30" fill="url(#bar)" fill-opacity=".22" stroke="#c8ccd4" stroke-opacity=".5"/>
+  <ellipse cx="666" cy="236" rx="9" ry="30" fill="#26262c" stroke="#c8ccd4" stroke-opacity=".5"/>
+
+  <!-- cinq capteurs -->
+  <g>
+    <g stroke="#c8ccd4" stroke-opacity=".45" stroke-width="1.4">
+      <path d="M170 206 v-26 M282 206 v-26 M394 206 v-26 M506 206 v-26 M618 206 v-26"/>
+    </g>
+    <g fill="#e4e8ee">
+      <circle cx="170" cy="176" r="5"/><circle cx="282" cy="176" r="5"/><circle cx="394" cy="176" r="5"/>
+      <circle cx="506" cy="176" r="5"/><circle cx="618" cy="176" r="5"/>
+    </g>
+    <g font-family="Georgia,serif" font-size="10" fill="#8d929c" letter-spacing="1.2" text-anchor="middle">
+      <text x="170" y="162">C1</text><text x="282" y="162">C2</text><text x="394" y="162">C3</text>
+      <text x="506" y="162">C4</text><text x="618" y="162">C5</text>
+    </g>
+  </g>
+
+  <!-- pertes par convection -->
+  <g stroke="#c8ccd4" stroke-opacity=".3" stroke-width="1.4" fill="none">
+    <path d="M200 282 v22 M260 282 v22 M320 282 v22 M380 282 v22 M440 282 v22 M500 282 v22 M560 282 v22 M620 282 v22"/>
+  </g>
+  <text x="118" y="322" font-family="Georgia,serif" font-size="11" fill="#5f636c" letter-spacing="2">CONVECTION  ·  T∞ = 22 °C</text>
+
+  <!-- profil de température : décroissance exponentielle -->
+  <g stroke="#c8ccd4" stroke-opacity=".45" stroke-width="1.4">
+    <path d="M118 500 h548"/><path d="M118 500 v-130"/>
+  </g>
+  <path d="M118 372 C 220 404, 330 440, 440 462 S 600 486, 666 490"
+        stroke="#e4e8ee" stroke-width="2.6" fill="none"/>
+  <path d="M118 386 C 220 424, 330 458, 440 476 S 600 494, 666 496"
+        stroke="#8d929c" stroke-width="1.8" fill="none" stroke-dasharray="7 6"/>
+  <g fill="#e4e8ee">
+    <circle cx="170" cy="386" r="4"/><circle cx="282" cy="424" r="4"/><circle cx="394" cy="452" r="4"/>
+    <circle cx="506" cy="472" r="4"/><circle cx="618" cy="486" r="4"/>
+  </g>
+
+  <g font-family="Georgia,serif" font-size="12" fill="#c8ccd4">
+    <text x="128" y="366">100 °C</text>
+    <text x="614" y="516">62 °C</text>
+  </g>
+  <g font-family="Georgia,serif" font-size="10" fill="#8d929c" letter-spacing="1.6">
+    <text x="452" y="360">— simulation</text>
+    <text x="452" y="376">-- expérimental</text>
+  </g>
+
+  <text x="118" y="556" font-family="Georgia,serif" font-size="13" fill="#8d929c" letter-spacing="3">AILETTE CUIVRE · COMSOL · MATLAB</text>
+</svg>
